@@ -77,6 +77,7 @@ main { overflow: hidden; }
 .portfolio-heading { max-width: 70rem; margin-bottom: 4.5rem; }
 .portfolio-heading h2, .about-grid h2, .contact-panel h2 { margin: 1.1rem 0 1.2rem; font-size: clamp(3.4rem, 4vw, 5rem); line-height: 1.13; letter-spacing: -.035em; }
 .portfolio-heading > p:last-child { color: var(--muted); font-size: 1.85rem; line-height: 1.55; }
+.experience-section .portfolio-heading { max-width: none; }
 
 .projects { background: var(--paper); }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 2.4rem; }
@@ -95,8 +96,8 @@ main { overflow: hidden; }
 .project-card__copy { color: var(--muted); font-size: 1.65rem; line-height: 1.6; margin-top: 1.4rem; }
 .project-card__outcome { margin-top: 1.7rem; padding: 1.2rem 1.5rem; border-left: 3px solid var(--teal); background: #eaf8f6; color: #25515a; font-size: 1.5rem; line-height: 1.45; }
 .project-card__outcome strong { margin-right: .4rem; color: var(--ink); }
-.project-card__tags, .role-card__tags { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 2rem; }
-.project-card__tags span, .role-card__tags span { border-radius: 999px; background: #edf1fa; color: #384967; padding: .55rem 1.05rem; font-size: 1.25rem; font-weight: 700; }
+.project-card__tags, .role-card__tags, .hackathon-card__tags { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 2rem; }
+.project-card__tags span, .role-card__tags span, .hackathon-card__tags span { border-radius: 999px; background: #edf1fa; color: #384967; padding: .55rem 1.05rem; font-size: 1.25rem; font-weight: 700; }
 .card-links { display: flex; flex-wrap: wrap; gap: 1.2rem 2rem; margin-top: auto; padding-top: 2.5rem; }
 .card-links a, .more-work a, .about-grid__copy a { color: #3730a3; font-size: 1.45rem; font-weight: 800; text-decoration: underline; text-decoration-color: #aaa5e8; text-underline-offset: .4rem; }
 .card-links a:hover, .more-work a:hover, .about-grid__copy a:hover { color: #161084; }
@@ -129,6 +130,7 @@ main { overflow: hidden; }
 .hackathon-card--winner p { color: #d8e5ef; }
 .hackathon-card--winner .hackathon-card__focus { color: #fff !important; }
 .hackathon-card--winner .card-links a { color: #9cece3; text-decoration-color: #5bafaa; }
+.hackathon-card--winner .hackathon-card__tags span { background: #294764; color: #e4faf7; }
 
 .about { background: #fff; }
 .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 7rem; align-items: start; }
@@ -137,10 +139,11 @@ main { overflow: hidden; }
 .about-grid__copy a { display: inline-block; margin-top: 1.2rem; }
 
 .skills-section { background: var(--paper); }
-.toolkit-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.6rem; }
-.toolkit-grid > div { padding: 2.6rem; border-radius: 1.3rem; background: #fff; border: 1px solid var(--line); }
-.toolkit-grid h3 { font-size: 1.9rem; margin-bottom: 1rem; }
-.toolkit-grid p { color: var(--muted); font-size: 1.55rem; line-height: 1.65; }
+.toolkit-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1.6rem; }
+.toolkit-grid article { padding: 2.6rem; border-radius: 1.3rem; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--teal); }
+.toolkit-grid h3 { font-size: 1.9rem; margin-bottom: 1.5rem; }
+.toolkit-tags { display: flex; flex-wrap: wrap; gap: .7rem; }
+.toolkit-tags span { border-radius: 999px; background: #edf1fa; color: #384967; padding: .55rem 1.05rem; font-size: 1.25rem; font-weight: 700; }
 
 .contact { background: #182c49; text-align: center; color: #fff; }
 .contact-panel { display: flex; flex-direction: column; align-items: center; }
@@ -158,6 +161,7 @@ main { overflow: hidden; }
   .header__sm-menu { left: 0; right: 0; width: 100%; }
   .header__sm-menu--active { visibility: visible; opacity: 1; }
   .experience-grid { grid-template-columns: 1fr; }
+  .toolkit-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .role-card { padding: 2.5rem; }
 }
 @media (max-width: 760px) {
