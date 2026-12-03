@@ -22,3 +22,7 @@ mobileMenu.addEventListener('click', (event) => {
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') setMenuOpen(false);
 });
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 1050) setMenuOpen(false);
+});
