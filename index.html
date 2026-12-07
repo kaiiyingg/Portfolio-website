@@ -10,7 +10,7 @@
 
     <link rel="icon" href="imgs/jpeg/ky_initial.jpg" type="image/jpeg" />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/portfolio.css" />
+    <link rel="stylesheet" href="css/portfolio.css?v=20261207-timeline" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -120,12 +120,39 @@
 
     <section id="experience" class="experience-section sec-pad portfolio-section">
       <div class="main-container">
-        <div class="portfolio-heading"><p class="section-kicker">Industry experience</p><h2>From brief to deployment</h2><p>My internships taught me to balance useful features, reliable systems, and the people who depend on them.</p></div>
-        <div class="experience-grid">
-          <article class="role-card"><div class="role-card__top"><span>Singapore, 2026</span><span>Full stack developer intern</span></div><h3>Panasonic R&amp;D Center</h3><p class="role-card__lead">Built configurable AI tools for real customer workflows.</p><p>Owned a text and voice AI platform from requirements to deployment on company servers. I also expanded an enterprise knowledge assistant with conversation history and multimodal retrieval, then traced production bottlenecks before its AWS redeployment.</p><div class="role-card__tags"><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>MinIO</span><span>Docker</span><span>AWS</span><span>Cloudflare</span></div></article>
-          <article class="role-card"><div class="role-card__top"><span>Singapore, 2026</span><span>Full stack developer intern</span></div><h3>Hutchinson Research &amp; Innovation</h3><p class="role-card__lead">Made development faster and documents easier to use.</p><p>Built a frontend automation framework with quality checks that reduced feature development time by 70%. A retrieval pipeline I developed filled complex Excel templates with 90% accuracy while preserving formatting.</p><div class="role-card__tags"><span>TypeScript</span><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>RAG</span><span>Cohere</span><span>k6</span><span>Docker</span><span>Azure</span></div></article>
-          <article class="role-card"><div class="role-card__top"><span>Singapore, 2025</span><span>Software developer intern</span></div><h3>TetriXX</h3><p class="role-card__lead">Turned logistics processes into dependable backend services.</p><p>Built Java and Spring Boot APIs and automated freight invoice recalculation. The workflow improved freight cost accuracy by 15%, supported by tests, validation, and API documentation.</p><div class="role-card__tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Python</span><span>Pytest</span><span>Docker</span><span>Postman</span></div></article>
-        </div>
+        <div class="portfolio-heading"><p class="section-kicker">Industry experience</p><h2>My experience over time</h2><p>Three internships, from backend services to full stack products and practical AI.</p></div>
+        <ol class="experience-timeline">
+          <li class="timeline-item">
+            <details>
+              <summary>
+                <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2026-07">Jul 2026</time> – <time datetime="2026-12">Dec 2026</time></span><span class="timeline-item__duration">6 months</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">Panasonic R&amp;D Center</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">Built configurable AI tools for real customer workflows.</span></span>
+                <span class="timeline-item__toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="timeline-item__details"><p>Owned a text and voice AI platform from requirements to deployment on company servers. I also expanded an enterprise knowledge assistant with conversation history and multimodal retrieval, then traced production bottlenecks before its AWS redeployment.</p><div class="role-card__tags"><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>MinIO</span><span>Docker</span><span>AWS</span><span>Cloudflare</span></div></div>
+            </details>
+          </li>
+          <li class="timeline-item">
+            <details>
+              <summary>
+                <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2026-05">May 2026</time> – <time datetime="2026-07">Jul 2026</time></span><span class="timeline-item__duration">3 months</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">Hutchinson Research &amp; Innovation</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">Made development faster and documents easier to use.</span></span>
+                <span class="timeline-item__toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="timeline-item__details"><p>Built a frontend automation framework with quality checks that reduced feature development time by 70%. A retrieval pipeline I developed filled complex Excel templates with 90% accuracy while preserving formatting.</p><div class="role-card__tags"><span>TypeScript</span><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>RAG</span><span>Cohere</span><span>k6</span><span>Docker</span><span>Azure</span></div></div>
+            </details>
+          </li>
+          <li class="timeline-item">
+            <details>
+              <summary>
+                <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2025-05">May 2025</time> – <time datetime="2025-08">Aug 2025</time></span><span class="timeline-item__duration">4 months</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">TetriXX</span><span class="timeline-item__role">Software developer intern</span><span class="timeline-item__preview">Turned logistics processes into dependable backend services.</span></span>
+                <span class="timeline-item__toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="timeline-item__details"><p>Built Java and Spring Boot APIs and automated freight invoice recalculation. The workflow improved freight cost accuracy by 15%, supported by tests, validation, and API documentation.</p><div class="role-card__tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Python</span><span>Pytest</span><span>Docker</span><span>Postman</span></div></div>
+            </details>
+          </li>
+        </ol>
       </div>
     </section>
 
