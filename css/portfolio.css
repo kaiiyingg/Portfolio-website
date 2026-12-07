@@ -163,7 +163,6 @@ main { overflow: hidden; }
 .award-badges { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .7rem; margin-top: 1.2rem; }
 .winner-badge { display: inline-flex; flex-wrap: wrap; gap: .5rem; padding: .7rem 1.1rem; border: 1px solid #e5c77f; border-radius: 999px; color: #624515; background: linear-gradient(110deg, #fff4d8 20%, #ffe7ac 50%, #fff4d8 80%); background-size: 220% 100%; font-size: 1.3rem; font-weight: 800; line-height: 1.2; animation: winner-glint 5s ease-in-out infinite; }
 .winner-badge span { color: #71562a; }
-.winner-badge--reka { border-color: #d7c3e6; color: #5a3e7b; background: #f4edf9; animation: none; }
 @keyframes winner-glint { 0%, 100% { background-position: 100% 0; } 50% { background-position: 0 0; } }
 .hackathon-card h3 { font-size: 2.25rem; line-height: 1.25; margin: 1.2rem 0; }
 .hackathon-card__focus { font-size: 1.75rem !important; font-weight: 800; color: var(--ink) !important; }
