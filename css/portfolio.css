@@ -86,7 +86,7 @@ main { overflow: hidden; }
 .project-card--featured { grid-column: 1 / -1; flex-direction: row; }
 .project-card__visual { min-height: 25rem; background: #f0eaf7; display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .project-card__visual img { display: block; width: 100%; height: 100%; max-height: 30rem; object-fit: cover; object-position: top center; }
-.project-card--featured .project-card__visual { width: 43%; flex: 0 0 43%; min-height: 42rem; }
+.project-card--featured .project-card__visual { width: 38%; flex: 0 0 38%; min-height: 0; }
 .project-card__visual--pilly { background: #fff; padding: 0; }
 .project-card__visual--pilly img { width: 100%; height: auto; max-height: none; object-fit: contain; }
 .project-card__body { display: flex; flex-direction: column; flex: 1; padding: 3.5rem; }
@@ -99,6 +99,7 @@ main { overflow: hidden; }
 .project-card__tags, .role-card__tags, .hackathon-card__tags { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 2rem; }
 .project-card__tags span, .role-card__tags span, .hackathon-card__tags span { border-radius: 999px; background: #f1edf7; color: #554770; padding: .55rem 1.05rem; font-size: 1.25rem; font-weight: 700; }
 .card-links { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: auto; padding-top: 2.5rem; }
+.project-card--featured .card-links { padding-top: 1.2rem; }
 .card-links a, .more-work a {
   display: inline-flex;
   align-items: center;
