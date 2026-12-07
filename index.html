@@ -10,7 +10,7 @@
 
     <link rel="icon" href="imgs/jpeg/ky_initial.jpg" type="image/jpeg" />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/portfolio.css?v=20261207-portrait" />
+    <link rel="stylesheet" href="css/portfolio.css?v=20261207-photo-placement" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,7 +25,7 @@
         <a href="#home" class="header__logo-container" aria-label="Chong Kai Ying, back to top">
           <div class="header__logo-img-cont">
             <img
-              src="./imgs/jpeg/professional_standing_image.jpg"
+              src="./imgs/jpeg/professional_profile.jpg"
               alt="Portrait of Kai Ying"
               class="header__logo-img"
             />
@@ -97,11 +97,11 @@
       </div>
     </section>
 
-    <section id="projects" class="projects sec-pad portfolio-section">
+    <section class="projects sec-pad portfolio-section">
       <div class="main-container">
-        <div class="portfolio-heading"><p class="section-kicker">Featured work</p><h2>Products I've built</h2><p>Each started with a real problem and led to a working experience.</p></div>
+        <div class="portfolio-heading" id="projects"><p class="section-kicker">Featured work</p><h2>Products I've built</h2><p>Each started with a real problem and led to a working experience.</p></div>
         <div class="project-grid">
-          <article class="project-card project-card--featured">
+          <article class="project-card project-card--featured" id="pilly">
             <div class="project-card__visual project-card__visual--pilly"><img src="./imgs/png/pilly_logo.png" alt="Pilly logo" loading="lazy" /></div>
             <div class="project-card__body"><p class="project-card__eyebrow">Patient-facing pharmacy platform</p><h3>Pilly</h3><p class="project-card__pitch">Making hospital pharmacy visits clearer and safer.</p><p class="project-card__copy">Our team built a multilingual pharmacy platform that supports medication checks and pill counting while giving patients live queue updates, reminders, and an AI assistant across text, voice, image, and video.</p><p class="project-card__outcome"><strong>Outcome</strong> 1st of 35 teams at NTU SummerBuild and Best Use of Reka AI.</p><div class="project-card__tags"><span>React</span><span>FastAPI</span><span>Supabase</span><span>Reka AI</span><span>GPT 4.1</span><span>PWA</span></div><div class="card-links"><a href="https://devpost.com/software/pilly-689q31" target="_blank" rel="noreferrer noopener">Devpost</a><a href="https://www.youtube.com/watch?v=iFPMjVzcIf0" target="_blank" rel="noreferrer noopener">Demo</a><a href="https://github.com/kaiiyingg/SummerBuild" target="_blank" rel="noreferrer noopener">GitHub</a><a href="https://pilly-hn6n.onrender.com/" target="_blank" rel="noreferrer noopener">App</a></div></div>
           </article>
@@ -120,36 +120,36 @@
 
     <section id="experience" class="experience-section sec-pad portfolio-section">
       <div class="main-container">
-        <div class="portfolio-heading"><p class="section-kicker">Industry experience</p><h2>My experience over time</h2><p>Three internships, from backend services to full stack products and practical AI.</p></div>
+        <div class="portfolio-heading"><p class="section-kicker">Industry experience</p><h2>My experience over time</h2><p>Across three internships, I grew from building reliable backend services to owning full stack products and deploying AI tools shaped by real teams.</p></div>
         <ol class="experience-timeline">
           <li class="timeline-item">
             <details>
               <summary>
                 <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2026-07">Jul 2026</time> – <time datetime="2026-12">Dec 2026</time></span><span class="timeline-item__duration">6 months</span></span>
-                <span class="timeline-item__main"><span class="timeline-item__company">Panasonic R&amp;D Center</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">Built configurable AI tools for real customer workflows.</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">Panasonic R&amp;D Center</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">I built a reusable text and voice AI platform end to end, ready for customer demos without rebuilding it.</span></span>
                 <span class="timeline-item__toggle" aria-hidden="true"></span>
               </summary>
-              <div class="timeline-item__details"><p>Owned a text and voice AI platform from requirements to deployment on company servers. I also expanded an enterprise knowledge assistant with conversation history and multimodal retrieval, then traced production bottlenecks before its AWS redeployment.</p><div class="role-card__tags"><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>MinIO</span><span>Docker</span><span>AWS</span><span>Cloudflare</span></div></div>
+              <div class="timeline-item__details"><p>I designed and built a configurable text and voice AI platform from the ground up. Reusable workflows and access controls let sales teams demo new customer use cases without rebuilding it. I also added conversation history and multimodal retrieval to an enterprise knowledge assistant, then traced performance bottlenecks before its AWS redeployment.</p><div class="role-card__tags"><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>MinIO</span><span>Docker</span><span>AWS</span><span>Cloudflare</span></div></div>
             </details>
           </li>
           <li class="timeline-item">
             <details>
               <summary>
                 <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2026-05">May 2026</time> – <time datetime="2026-07">Jul 2026</time></span><span class="timeline-item__duration">3 months</span></span>
-                <span class="timeline-item__main"><span class="timeline-item__company">Hutchinson Research &amp; Innovation</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">Made development faster and documents easier to use.</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">Hutchinson Research &amp; Innovation</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">I cut feature delivery time by 70% and filled complex Excel templates with 90% accuracy.</span></span>
                 <span class="timeline-item__toggle" aria-hidden="true"></span>
               </summary>
-              <div class="timeline-item__details"><p>Built a frontend automation framework with quality checks that reduced feature development time by 70%. A retrieval pipeline I developed filled complex Excel templates with 90% accuracy while preserving formatting.</p><div class="role-card__tags"><span>TypeScript</span><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>RAG</span><span>Cohere</span><span>k6</span><span>Docker</span><span>Azure</span></div></div>
+              <div class="timeline-item__details"><p>I built a frontend automation framework with security and quality checks that cut feature development time by 70%, then helped the team adopt it. For document-heavy work, I combined vector and keyword search with layout-aware extraction to fill multi-sheet Excel templates at 90% accuracy while preserving their formatting. I also benchmarked retrieval and load-tested services to find issues before deployment.</p><div class="role-card__tags"><span>TypeScript</span><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>RAG</span><span>Cohere</span><span>k6</span><span>Docker</span><span>Azure</span></div></div>
             </details>
           </li>
           <li class="timeline-item">
             <details>
               <summary>
                 <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2025-05">May 2025</time> – <time datetime="2025-08">Aug 2025</time></span><span class="timeline-item__duration">4 months</span></span>
-                <span class="timeline-item__main"><span class="timeline-item__company">TetriXX</span><span class="timeline-item__role">Software developer intern</span><span class="timeline-item__preview">Turned logistics processes into dependable backend services.</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">TetriXX</span><span class="timeline-item__role">Software developer intern</span><span class="timeline-item__preview">I automated freight pricing to improve cost accuracy by 15% and built APIs the team could rely on.</span></span>
                 <span class="timeline-item__toggle" aria-hidden="true"></span>
               </summary>
-              <div class="timeline-item__details"><p>Built Java and Spring Boot APIs and automated freight invoice recalculation. The workflow improved freight cost accuracy by 15%, supported by tests, validation, and API documentation.</p><div class="role-card__tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Python</span><span>Pytest</span><span>Docker</span><span>Postman</span></div></div>
+              <div class="timeline-item__details"><p>I built layered Spring Boot APIs for logistics data and automated freight invoice recalculation against contract prices. That improved freight cost accuracy by 15% and made historical costs easier to analyse. Tests, validation, and API documentation helped the team maintain the services with confidence.</p><div class="role-card__tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Python</span><span>Pytest</span><span>Docker</span><span>Postman</span></div></div>
             </details>
           </li>
         </ol>
@@ -162,8 +162,8 @@
         <div class="hackathon-grid">
           <article class="hackathon-card"><span class="hackathon-card__date">Oct 2026</span><h3>JPMorganChase Code for Good</h3><p class="hackathon-card__focus">Making early learning gaps easier to spot.</p><p>I led a team of four building a gamified assessment platform for young students, with instant feedback and AI insights that help tutors tailor support.</p><div class="hackathon-card__tags"><span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span></div><div class="card-links"><a href="https://github.com/oreonat-code/Cat-on-a-Mission" target="_blank" rel="noreferrer noopener">GitHub</a><a href="https://docs.google.com/presentation/d/1lgmaqT44ZVx2WKieAjXuFZjZw7M_VKrbDF-XJ6sOhAQ/edit?usp=sharing" target="_blank" rel="noreferrer noopener">Slides</a></div></article>
           <article class="hackathon-card"><span class="hackathon-card__date">Jul–Aug 2026</span><h3>Morgan Stanley Code to Give</h3><p class="hackathon-card__focus">Giving a nonprofit one place to coordinate its work.</p><p>With a team of six, I built responsive full stack features for volunteer, beneficiary, event, and course management, alongside matching and impact analytics.</p><div class="hackathon-card__tags"><span>TypeScript</span><span>React</span><span>Tailwind CSS</span><span>FastAPI</span></div><div class="card-links"><a href="https://github.com/sri7373/Morgan-Stanley-Hackathon-Code-to-Give-Team-10" target="_blank" rel="noreferrer noopener">GitHub</a></div></article>
-          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">June 2026, first of 35 teams</span><h3>NTU SummerBuild</h3><p class="hackathon-card__focus">Best Use of Reka AI</p><p>Our team built Pilly to make pharmacy workflows safer and patient communication more accessible across four languages.</p><div class="hackathon-card__tags"><span>Reka AI</span><span>GPT 4.1</span><span>PWA</span></div><div class="card-links"><a href="#projects">Explore Pilly</a><a href="https://reka.ai/news/what-some-students-built-with-reka-ai-in-four-weeks" target="_blank" rel="noreferrer noopener">Reka AI blog</a></div></article>
-          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">September 2025, first of 20 teams</span><h3>GIC #CODETOIMPACT</h3><p class="hackathon-card__focus">Turning lengthy investment documents into actionable risk insights.</p><p>I led a team of five building fast risk analytics APIs and an AI reporting and compliance tool that could identify guideline breaches in 100+ page documents.</p><div class="hackathon-card__tags"><span>LangChain</span><span>RAG</span><span>AWS EC2</span></div><div class="card-links"><a href="https://www.linkedin.com/posts/kai-ying-chong-907bb6178_codetoimpact-gic-gichackathon-activity-7370650020624334848-KX4d" target="_blank" rel="noreferrer noopener">LinkedIn post</a></div></article>
+          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">June 2026</span><span class="winner-badge">Champion <span>1st of 35 teams</span></span><h3>NTU SummerBuild</h3><p class="hackathon-card__focus">Helping pharmacies catch errors while keeping patients informed.</p><p>Our team built Pilly for medication checks, pill counting, live queue updates, and AI support in four languages. We also won Best Use of Reka AI.</p><div class="hackathon-card__tags"><span>Reka AI</span><span>GPT 4.1</span><span>PWA</span></div><div class="card-links"><a href="#pilly">Explore Pilly</a><a href="https://reka.ai/news/what-some-students-built-with-reka-ai-in-four-weeks" target="_blank" rel="noreferrer noopener">Reka AI blog</a></div></article>
+          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">September 2025</span><span class="winner-badge">Champion <span>1st of 20 teams</span></span><h3>GIC #CODETOIMPACT</h3><p class="hackathon-card__focus">Turning lengthy investment documents into actionable risk insights.</p><p>I led a team of five building fast risk analytics APIs and an AI reporting and compliance tool that could identify guideline breaches in 100+ page documents.</p><div class="hackathon-card__tags"><span>LangChain</span><span>RAG</span><span>AWS EC2</span></div><div class="card-links"><a href="https://www.linkedin.com/posts/kai-ying-chong-907bb6178_codetoimpact-gic-gichackathon-activity-7370650020624334848-KX4d" target="_blank" rel="noreferrer noopener">LinkedIn post</a></div></article>
         </div>
       </div>
     </section>

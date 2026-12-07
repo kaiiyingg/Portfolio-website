@@ -145,7 +145,7 @@ main { overflow: hidden; }
 .timeline-item__company { color: var(--ink); font-size: 2.25rem; font-weight: 800; line-height: 1.2; }
 .timeline-item__role { margin-top: .5rem; color: #705a86; font-size: 1.55rem; font-weight: 700; }
 .timeline-item__preview { max-height: 0; overflow: hidden; opacity: 0; color: var(--muted); font-size: 1.5rem; line-height: 1.5; transition: max-height .25s, margin .25s, opacity .25s; }
-.timeline-item summary:hover .timeline-item__preview, .timeline-item summary:focus-visible .timeline-item__preview, .timeline-item details[open] .timeline-item__preview { max-height: 8rem; margin-top: .8rem; opacity: 1; }
+.timeline-item summary:hover .timeline-item__preview, .timeline-item summary:focus-visible .timeline-item__preview, .timeline-item details[open] .timeline-item__preview { max-height: 12rem; margin-top: .8rem; opacity: 1; }
 .timeline-item__toggle { display: grid; place-items: center; width: 3.8rem; height: 3.8rem; border-radius: 50%; background: #f4edf8; color: var(--accent); font-size: 2rem; font-weight: 400; line-height: 1; }
 .timeline-item__toggle::before { content: "+"; }
 .timeline-item details[open] .timeline-item__toggle::before { content: "−"; }
@@ -158,7 +158,10 @@ main { overflow: hidden; }
 .hackathon-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 1.5rem; padding: 3rem; background: #fff; transition: transform .2s, box-shadow .2s; }
 .hackathon-card--winner { background: #382b55; border-color: #382b55; color: #fff; }
 .hackathon-card__date { color: var(--accent); font-size: 1.3rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; }
-.hackathon-card--winner .hackathon-card__date { color: #f3b6ca; }
+.hackathon-card--winner .hackathon-card__date { color: #f1e9fa; }
+.winner-badge { display: inline-flex; flex-wrap: wrap; align-self: flex-start; gap: .6rem; margin-top: 1.2rem; padding: .8rem 1.3rem; border: 1px solid rgba(255, 220, 134, .62); border-radius: 999px; color: #ffe09a; background: linear-gradient(110deg, rgba(255, 220, 134, .1) 20%, rgba(255, 220, 134, .34) 50%, rgba(255, 220, 134, .1) 80%); background-size: 220% 100%; font-size: 1.4rem; font-weight: 800; line-height: 1.2; animation: winner-glint 5s ease-in-out infinite; }
+.winner-badge span { color: #fff9e9; }
+@keyframes winner-glint { 0%, 100% { background-position: 100% 0; } 50% { background-position: 0 0; } }
 .hackathon-card h3 { font-size: 2.25rem; line-height: 1.25; margin: 1.2rem 0; }
 .hackathon-card__focus { font-size: 1.75rem !important; font-weight: 800; color: var(--ink) !important; }
 .hackathon-card p { color: var(--muted); font-size: 1.5rem; line-height: 1.6; }
@@ -231,7 +234,7 @@ main { overflow: hidden; }
 .header__content { max-width: none; padding: 1rem clamp(2rem, 3.5vw, 5rem); gap: 2rem; }
 .header__logo-container { flex: 0 0 auto; min-width: 0; }
 .header__logo-img-cont { flex: 0 0 5rem; width: 5rem; height: 5rem; margin-right: 1.5rem; }
-.header__logo-img { object-position: center 32%; transform: scale(4); transform-origin: 60% 48%; }
+.header__logo-img { object-position: center 32%; }
 .header__logo-sub { font-size: 1.8rem; letter-spacing: .05em; }
 .header__link { font-size: 1.6rem; padding: 1.8rem clamp(1rem, 1.5vw, 3rem); }
 
@@ -248,9 +251,9 @@ main { overflow: hidden; }
   inset: auto;
   transform: none;
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(28rem, .75fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(28rem, .9fr);
   align-items: center;
-  gap: clamp(4rem, 7vw, 9rem);
+  gap: clamp(4rem, 5vw, 6rem);
   width: min(120rem, calc(100% - 5rem));
   max-width: none;
   min-height: 0;
@@ -324,7 +327,7 @@ main { overflow: hidden; }
 .hero-actions .btn:hover { background: #4d3685; }
 .hero-email { color: var(--accent); background: #fff; border: 1px solid #d7cbe6; }
 .hero-email:hover { color: #4d3685; background: #f0e9f5; }
-.home-hero__portrait-wrap { position: relative; z-index: 0; width: 100%; max-width: 34rem; justify-self: end; }
+.home-hero__portrait-wrap { position: relative; z-index: 0; width: 100%; max-width: 34rem; justify-self: center; }
 .home-hero__portrait-wrap::before {
   content: "";
   position: absolute;
