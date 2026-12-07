@@ -150,7 +150,9 @@ main { overflow: hidden; }
 .timeline-item__toggle::before { content: "+"; }
 .timeline-item details[open] .timeline-item__toggle::before { content: "−"; }
 .timeline-item__details { margin: 0 2.8rem 2.5rem 23.8rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
-.timeline-item__details p { max-width: 80rem; color: var(--muted); font-size: 1.6rem; line-height: 1.6; }
+.timeline-item__highlights { display: grid; gap: 1.15rem; max-width: 80rem; margin: 0; padding-left: 1.9rem; list-style: disc; }
+.timeline-item__highlights li { padding-left: .35rem; color: var(--muted); font-size: 1.6rem; line-height: 1.6; }
+.timeline-item__highlights li::marker { color: var(--accent); }
 .timeline-item__details .role-card__tags { margin-top: 1.6rem; padding-top: 0; }
 
 .hackathons-section { background: #fff5f8; }
