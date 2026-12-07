@@ -26,3 +26,23 @@ document.addEventListener('keydown', (event) => {
 window.addEventListener('resize', () => {
   if (window.innerWidth > 1050) setMenuOpen(false);
 });
+
+const typedName = document.querySelector('.hero-typed');
+if (typedName) {
+  const fullName = typedName.dataset.text;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    typedName.classList.add('is-complete');
+  } else {
+    typedName.classList.remove('is-complete');
+    typedName.textContent = '';
+    let character = 0;
+    const typing = window.setInterval(() => {
+      character += 1;
+      typedName.textContent = fullName.slice(0, character);
+      if (character === fullName.length) {
+        window.clearInterval(typing);
+        typedName.classList.add('is-complete');
+      }
+    }, 115);
+  }
+}
