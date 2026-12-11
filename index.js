@@ -27,17 +27,35 @@ window.addEventListener('resize', () => {
   if (window.innerWidth > 1050) setMenuOpen(false);
 });
 
-// Hero portrait: reveal the playful photo only when someone activates it.
+// Hero portrait: preview on mouse hover, or keep it visible after activation.
 const portraitWrap = document.querySelector('.home-hero__portrait-wrap');
 if (portraitWrap) {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  portraitWrap.addEventListener('click', () => {
-    const showCheese = !portraitWrap.classList.contains('is-cheese');
-    portraitWrap.classList.toggle('is-cheese', showCheese);
-    portraitWrap.setAttribute('aria-pressed', String(showCheese));
-    portraitWrap.setAttribute('aria-label', showCheese ? "Show Kai Ying's original photo" : "Show Kai Ying's playful photo");
+  let isHovering = false;
+  let isPinned = false;
 
-    if (showCheese && !reduceMotion) {
+  const updatePortrait = () => {
+    portraitWrap.classList.toggle('is-cheese', isHovering || isPinned);
+    portraitWrap.setAttribute('aria-pressed', String(isPinned));
+  };
+
+  portraitWrap.addEventListener('pointerenter', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    isHovering = true;
+    updatePortrait();
+  });
+
+  portraitWrap.addEventListener('pointerleave', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    isHovering = false;
+    updatePortrait();
+  });
+
+  portraitWrap.addEventListener('click', () => {
+    isPinned = !isPinned;
+    updatePortrait();
+
+    if (isPinned && !isHovering && !reduceMotion) {
       portraitWrap.classList.remove('is-flash');
       void portraitWrap.offsetWidth;
       portraitWrap.classList.add('is-flash');

@@ -200,9 +200,15 @@ main { overflow: hidden; }
 .main-footer { background: #251d3a; color: #d8cee0; }
 .main-footer__inner { display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding: 2.6rem 0; }
 .main-footer small, .main-footer__inner a { font-size: 1.35rem; line-height: 1.5; }
-.main-footer__inner a { color: #fff; font-weight: 700; }
-.main-footer__inner a:hover { color: #f4bdd0; }
-.main-footer__inner a span { margin-left: .4rem; }
+.main-footer__top { display: inline-flex; align-items: center; gap: 1rem; color: #fff; font-weight: 700; text-decoration: none; }
+.main-footer__top:hover { color: #f4bdd0; }
+.main-footer__top-icon { display: grid; place-items: center; width: 3.6rem; height: 3.6rem; border: 1px solid rgba(244,187,208,.45); border-radius: 50%; background: rgba(244,187,208,.12); color: #f4bdd0; font-size: 2rem; line-height: 1; transition: transform .2s ease, background .2s ease, color .2s ease; }
+.main-footer__top:hover .main-footer__top-icon, .main-footer__top:focus-visible .main-footer__top-icon { transform: translateY(-.35rem); background: #f4bdd0; color: #251d3a; }
+@media (prefers-reduced-motion: reduce) {
+  .main-footer__top-icon { transition: none; }
+  .main-footer__top:hover .main-footer__top-icon,
+  .main-footer__top:focus-visible .main-footer__top-icon { transform: none; }
+}
 
 @media (max-width: 1050px) {
   .header__links { display: none; }
@@ -352,14 +358,20 @@ main { overflow: hidden; }
 .portfolio-section { padding: 8rem 0; }
 .project-card, .hackathon-card, .toolkit-grid article { box-shadow: 0 7px 24px rgba(52, 36, 76, .045); }
 .achievement-strip { border-top: 1px solid #e7dced; border-bottom: 1px solid #e7dced; background: linear-gradient(90deg, #f2ebf7, #fbf7fb); }
-.achievement-strip__list { display: grid; grid-template-columns: .7fr 1.3fr 1.3fr; width: min(120rem, calc(100% - 5rem)); margin: 0 auto; padding: 2.2rem 0; list-style: none; }
-.achievement-strip__list li { display: flex; align-items: center; gap: 1.4rem; min-width: 0; padding: .4rem 2.4rem; border-left: 1px solid #d9cce5; }
-.achievement-strip__list li:first-child { padding-left: 0; border-left: 0; }
+.achievement-strip__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: min(120rem, calc(100% - 5rem)); margin: 0 auto; padding: 2.2rem 0; list-style: none; }
+.achievement-strip__list li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); align-items: start; gap: 1.4rem; min-width: 0; padding: 1rem 2.4rem; border-left: 1px solid #d9cce5; }
+.achievement-strip__list li:first-child { border-left: 0; }
 .achievement-strip__list strong { flex: none; color: var(--accent); font-size: clamp(3.2rem, 3.5vw, 4.2rem); line-height: 1; letter-spacing: -.05em; }
 .achievement-strip__list span { color: var(--ink); font-size: 1.55rem; font-weight: 800; line-height: 1.35; }
 .achievement-strip__list small { display: block; margin-top: .3rem; color: var(--muted); font-size: 1.25rem; font-weight: 600; line-height: 1.4; }
 .about.portfolio-section { padding: 7rem 0; }
 .about-grid { gap: 5rem; }
+
+@media (max-width: 900px) {
+  .achievement-strip__list { grid-template-columns: 1fr; width: min(100% - 4rem, 60rem); padding: 1rem 0; }
+  .achievement-strip__list li { padding: 1.4rem 0; border-left: 0; border-top: 1px solid #d9cce5; }
+  .achievement-strip__list li:first-child { border-top: 0; }
+}
 
 @media (max-width: 1050px) {
   .header__logo-img-cont { flex-basis: 4.5rem; width: 4.5rem; height: 4.5rem; margin-right: 1.2rem; }
@@ -368,10 +380,7 @@ main { overflow: hidden; }
 }
 @media (max-width: 760px) {
   .portfolio-section { padding: 6rem 0; }
-  .achievement-strip__list { grid-template-columns: 1fr; width: min(100% - 4rem, 60rem); padding: 1rem 0; }
-  .achievement-strip__list li { gap: 1.8rem; padding: 1.2rem 0; border-left: 0; border-top: 1px solid #d9cce5; }
-  .achievement-strip__list li:first-child { border-top: 0; }
-  .achievement-strip__list strong { flex-basis: 7rem; font-size: 3.2rem; }
+  .achievement-strip__list strong { font-size: 3.2rem; }
   .about.portfolio-section { padding: 5.5rem 0; }
   .experience-timeline { padding-left: 2.8rem; }
   .experience-timeline::before { left: .7rem; }

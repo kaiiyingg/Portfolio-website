@@ -12,7 +12,7 @@
     <link rel="icon" href="imgs/svg/ky_icon.svg" sizes="any" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="imgs/png/ky_icon_180.png" sizes="180x180" />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/portfolio.css?v=20261211-brand" />
+    <link rel="stylesheet" href="css/portfolio.css?v=20261211-footer-top" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -94,7 +94,7 @@
             <a href="#experience" class="hero-email">See my experience</a>
           </div>
         </div>
-        <button class="home-hero__portrait-wrap" type="button" aria-label="Show Kai Ying's playful photo" aria-pressed="false">
+        <button class="home-hero__portrait-wrap" type="button" aria-label="Toggle Kai Ying's playful photo" aria-pressed="false">
           <img src="./imgs/jpeg/professional_standing_image.jpg" alt="Kai Ying standing by a city window" class="home-hero__portrait" width="960" height="1280" />
           <img src="./imgs/jpeg/professional_standing_cheese.png" alt="" aria-hidden="true" class="home-hero__portrait home-hero__portrait--cheese" width="960" height="1280" />
           <span class="home-hero__flash" aria-hidden="true"></span>
@@ -148,14 +148,14 @@
             <details>
               <summary>
                 <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2026-07">Jul 2026</time> – <time datetime="2026-12">Dec 2026</time></span><span class="timeline-item__duration">6 months</span></span>
-                <span class="timeline-item__main"><span class="timeline-item__company">Panasonic R&amp;D Center</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">I took AI products from requirements to self-hosted deployment, traced production bottlenecks through logs and resource monitoring before redeploying on AWS EC2, and shaped solutions with stakeholders and accountants through weekly progress updates.</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">Panasonic R&amp;D Center</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">I built and deployed AI products, diagnosed production bottlenecks, and worked with stakeholders and accountants to turn business needs into practical workflows.</span></span>
                 <span class="timeline-item__toggle" aria-hidden="true"></span>
               </summary>
               <div class="timeline-item__details">
                 <ul class="timeline-item__highlights">
                   <li>I took a configurable text and voice AI platform from requirements to self-hosted deployment. Reusable workflows, role-based access, state-based routing, and automated benchmarks let sales teams demo customer use cases without rebuilding it.</li>
                   <li>I turned an enterprise knowledge assistant into a multi-session conversation tool with asynchronous history summaries and multimodal retrieval. I traced production bottlenecks through logs and resource monitoring before redeploying it on AWS EC2.</li>
-                  <li>For an AI analytics platform, I shaped requirements and solutions with stakeholders, presented progress weekly, and built interactive interfaces using existing algorithms and local language models. I also supported on-premises deployment for customer testing.</li>
+                  <li>For an AI analytics platform, I worked with stakeholders to translate business requirements into product workflows, presented progress weekly, and built interactive interfaces using existing algorithms and local language models. I also supported on-premises deployment for customer testing.</li>
                   <li>I worked with accountants to understand invoice-processing needs, proposed improvements, and redesigned interfaces to streamline the workflow and support automation.</li>
                 </ul>
                 <div class="role-card__tags"><span>Python</span><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>MinIO</span><span>Docker</span><span>AWS</span><span>Cloudflare</span></div>
@@ -166,7 +166,7 @@
             <details>
               <summary>
                 <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2026-05">May 2026</time> – <time datetime="2026-07">Jul 2026</time></span><span class="timeline-item__duration">3 months</span></span>
-                <span class="timeline-item__main"><span class="timeline-item__company">Hutchinson Research &amp; Innovation</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">I cut feature delivery time by 70% with a secure framework I trained developers to adopt, delivered 90% accurate Excel automation, and used benchmarks and k6 load tests to improve chatbot quality and find scaling limits before deployment.</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">Hutchinson Research &amp; Innovation</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">I cut feature development time by 70%, automated Excel templates with 90% accuracy, improved chatbot retrieval through benchmarking, and used k6 to find scaling limits across the application.</span></span>
                 <span class="timeline-item__toggle" aria-hidden="true"></span>
               </summary>
               <div class="timeline-item__details">
@@ -174,7 +174,7 @@
                   <li>I built a frontend automation framework with built-in security and code-quality checks, then trained developers to use it. It cut feature development time by 70%.</li>
                   <li>I combined vector search, keyword retrieval, and layout-aware extraction to populate complex multi-sheet Excel templates with 90% accuracy while preserving their formatting.</li>
                   <li>I improved a multilingual RAG chatbot with query-intent classification and Cohere reranking, using BEIR benchmarks to evaluate retrieval and reduce unsupported answers.</li>
-                  <li>I proposed a scalable architecture and built k6 load tests for container autoscaling, database connection pooling, and concurrent traffic, uncovering bottlenecks before deployment.</li>
+                  <li>I proposed a scalable application architecture and used k6 to load test the full app under concurrent traffic, uncovering bottlenecks in container autoscaling and database connection pooling before deployment.</li>
                 </ul>
                 <div class="role-card__tags"><span>Python</span><span>TypeScript</span><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>RAG</span><span>Cohere</span><span>k6</span><span>Docker</span><span>Azure</span></div>
               </div>
@@ -205,12 +205,12 @@
       <div class="main-container">
         <div class="portfolio-heading"><p class="section-kicker">Teamwork under pressure</p><h2>Hackathons &amp; impact</h2><p>Fast builds, thoughtful collaboration, and solutions shaped around the people using them.</p></div>
         <div class="hackathon-grid">
-          <article class="hackathon-card"><span class="hackathon-card__date">Oct 2026</span><h3>JPMorganChase Code for Good</h3><p class="hackathon-card__focus">Turning play into an early warning for learning gaps.</p><p>I led a team of four building a gamified assessment platform for young students, with instant feedback and AI insights that help tutors tailor support.</p><div class="hackathon-card__tags"><span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span></div><div class="card-links"><a href="https://github.com/oreonat-code/Cat-on-a-Mission" target="_blank" rel="noreferrer noopener">GitHub</a><a href="https://docs.google.com/presentation/d/1lgmaqT44ZVx2WKieAjXuFZjZw7M_VKrbDF-XJ6sOhAQ/edit?usp=sharing" target="_blank" rel="noreferrer noopener">Slides</a></div></article>
-          <article class="hackathon-card"><span class="hackathon-card__date">Jul–Aug 2026</span><h3>Morgan Stanley Code to Give</h3><p class="hackathon-card__focus">One hub for a nonprofit's people, events, and impact.</p><p>With a team of six, I built responsive full stack features for volunteer, beneficiary, event, and course management, alongside matching and impact analytics.</p><div class="hackathon-card__tags"><span>TypeScript</span><span>React</span><span>Tailwind CSS</span><span>Python</span><span>FastAPI</span></div><div class="card-links"><a href="https://github.com/sri7373/Morgan-Stanley-Hackathon-Code-to-Give-Team-10" target="_blank" rel="noreferrer noopener">GitHub</a></div></article>
-          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">June 2026</span><div class="award-badges"><span class="winner-badge">Overall Champion</span><span class="winner-badge">Best Use of Reka AI</span></div><h3>NTU SummerBuild</h3><p class="hackathon-card__focus">Safer pharmacy visits, built in four weeks.</p><p>We had four weeks to take Pilly from idea to a working, deployed app.</p><div class="card-links"><a href="#pilly">Explore Pilly</a></div></article>
-          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">September 2025</span><div class="award-badges"><span class="winner-badge">Champion <span>1st of 20 teams</span></span></div><h3>GIC #CODETOIMPACT</h3><p class="hackathon-card__focus">From 100+ page investment documents to clear risk answers.</p><p>I led a team of five building fast risk analytics APIs and an AI reporting and compliance chatbot that could identify guideline breaches in 100+ page documents.</p><div class="hackathon-card__tags"><span>LangChain</span><span>RAG</span><span>AWS EC2</span></div><div class="card-links"><a href="https://www.linkedin.com/posts/kai-ying-chong-907bb6178_codetoimpact-gic-gichackathon-activity-7370650020624334848-KX4d" target="_blank" rel="noreferrer noopener">LinkedIn post</a></div></article>
-          <article class="hackathon-card"><span class="hackathon-card__date">Jun–Jul 2025</span><h3>GovTech x NTUPC Product Hackathon</h3><p class="hackathon-card__focus">Making sustainability certificates quick to verify and hard to fake.</p><p>With three teammates, I explored market opportunities for GovTech’s no-code BoB platform and proposed a blockchain-based certificate verification concept. I designed OCR data extraction and automatic eligibility matching for the proposed workflow.</p><div class="hackathon-card__tags"><span>Market validation</span><span>OCR</span><span>Blockchain</span></div><div class="card-links"><a href="https://canva.link/57j996oee8jddyz" target="_blank" rel="noreferrer noopener">Slides</a></div></article>
-          <article class="hackathon-card"><span class="hackathon-card__date">Jan–Feb 2025</span><h3>Hack4Good NUS Web Development Hackathon</h3><p class="hackathon-card__focus">One web app for mini-mart shopping and vouchers.</p><p>In a team of four, I helped structure and develop a web-based mini-mart and voucher system.</p><div class="hackathon-card__tags"><span>React</span><span>Python</span></div></article>
+          <article class="hackathon-card"><span class="hackathon-card__date">Oct 2026</span><h3>JPMorganChase Code for Good</h3><p class="hackathon-card__focus">A playful Maths and English assessment with instant insights for tutors.</p><p>I led a team of four building a gamified assessment platform for young students, with instant feedback and AI insights that help tutors tailor support.</p><div class="hackathon-card__tags"><span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span></div><div class="card-links"><a href="https://github.com/oreonat-code/Cat-on-a-Mission" target="_blank" rel="noreferrer noopener">GitHub</a><a href="https://docs.google.com/presentation/d/1lgmaqT44ZVx2WKieAjXuFZjZw7M_VKrbDF-XJ6sOhAQ/edit?usp=sharing" target="_blank" rel="noreferrer noopener">Slides</a></div></article>
+          <article class="hackathon-card"><span class="hackathon-card__date">Jul–Aug 2026</span><h3>Morgan Stanley Code to Give</h3><p class="hackathon-card__focus">A platform to manage volunteer signups, courses and beneficiary records.</p><p>With a team of six, I built responsive full stack features for volunteer, beneficiary, event, and course management, alongside matching and impact analytics.</p><div class="hackathon-card__tags"><span>TypeScript</span><span>React</span><span>Tailwind CSS</span><span>Python</span><span>FastAPI</span></div><div class="card-links"><a href="https://github.com/sri7373/Morgan-Stanley-Hackathon-Code-to-Give-Team-10" target="_blank" rel="noreferrer noopener">GitHub</a></div></article>
+          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">June 2026</span><div class="award-badges"><span class="winner-badge">Overall Champion</span><span class="winner-badge">Best Use of Reka AI</span></div><h3>NTU SummerBuild</h3><p class="hackathon-card__focus">Pilly checks medications for pharmacists and tracks queues for patients.</p><p>We had four weeks to take Pilly from idea to a working, deployed app.</p><div class="card-links"><a href="#pilly">Explore Pilly</a></div></article>
+          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">September 2025</span><div class="award-badges"><span class="winner-badge">Champion <span>1st of 20 teams</span></span></div><h3>GIC #CODETOIMPACT</h3><p class="hackathon-card__focus">Risk analytics APIs and AI tools for investment reporting and compliance.</p><p>I led a team of five building fast risk analytics APIs and an AI reporting and compliance chatbot that could identify guideline breaches in 100+ page documents.</p><div class="hackathon-card__tags"><span>LangChain</span><span>RAG</span><span>AWS EC2</span></div><div class="card-links"><a href="https://www.linkedin.com/posts/kai-ying-chong-907bb6178_codetoimpact-gic-gichackathon-activity-7370650020624334848-KX4d" target="_blank" rel="noreferrer noopener">LinkedIn post</a></div></article>
+          <article class="hackathon-card"><span class="hackathon-card__date">Jun–Jul 2025</span><h3>GovTech x NTUPC Product Hackathon</h3><p class="hackathon-card__focus">One application flow for SMEs seeking green certifications and incentives.</p><p>Our team proposed Green BoB, a shared application workflow for SMEs across agencies and banks. I designed OCR form prefilling and eligibility matching to reduce repeat paperwork.</p><div class="hackathon-card__tags"><span>Market validation</span><span>OCR</span><span>Blockchain</span></div><div class="card-links"><a href="https://canva.link/57j996oee8jddyz" target="_blank" rel="noreferrer noopener">Slides</a></div></article>
+          <article class="hackathon-card"><span class="hackathon-card__date">Jan–Feb 2025</span><h3>Hack4Good NUS Web Development Hackathon</h3><p class="hackathon-card__focus">A digital minimart and voucher system for welfare home residents.</p><p>In a team of four, I helped structure and develop shopping and voucher flows for the web app.</p><div class="hackathon-card__tags"><span>React</span><span>Python</span></div></article>
         </div>
       </div>
     </section>
@@ -254,11 +254,11 @@
     <footer class="main-footer">
       <div class="main-container main-footer__inner">
         <small>&copy; 2026 Chong Kai Ying</small>
-        <a href="#home">Back to top <span aria-hidden="true">↑</span></a>
+        <a class="main-footer__top" href="#home"><span>Back to top</span><span class="main-footer__top-icon" aria-hidden="true">↑</span></a>
       </div>
     </footer>
 
-    <script src="./index.js?v=20261211-brand"></script>
+    <script src="./index.js?v=20261211-portrait-hover"></script>
   </body>
 </html>
 
