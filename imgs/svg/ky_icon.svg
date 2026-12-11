@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Kai Ying — KY</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7659b5"/>
+      <stop offset="1" stop-color="#382b55"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 18V46M27 18L13 32L27 46" stroke="#fff"/>
+    <path d="M36 18L44 32L52 18M44 32V46" stroke="#ffd5e4"/>
+  </g>
+</svg>

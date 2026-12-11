@@ -63,8 +63,8 @@ main { overflow: hidden; }
 .home-hero .heading-primary span { color: #9cece3; }
 .hero-intro { max-width: 75rem; margin-top: 2.5rem; color: #d9e9f5; font-size: 2.05rem; line-height: 1.6; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 2.4rem; margin-top: 3.5rem; }
-.hero-actions .btn, .contact-panel .btn { padding: 1.5rem 2.7rem; min-width: 0; border-radius: .9rem; color: #112843; background: #9cece3; box-shadow: none; font-size: 1.45rem; letter-spacing: .04em; text-transform: none; }
-.hero-actions .btn:hover, .contact-panel .btn:hover { background: #c2fff7; }
+.hero-actions .btn { padding: 1.5rem 2.7rem; min-width: 0; border-radius: .9rem; color: #112843; background: #9cece3; box-shadow: none; font-size: 1.45rem; letter-spacing: .04em; text-transform: none; }
+.hero-actions .btn:hover { background: #c2fff7; }
 .hero-email { color: #fff; font-size: 1.6rem; font-weight: 700; border-bottom: 1px solid #77d9ce; padding: .8rem 0; }
 .hero-email:hover { color: #9cece3; }
 .hero-proof { display: flex; flex-wrap: wrap; gap: 4rem; width: 100%; max-width: 82rem; margin-top: 7rem; padding-top: 2.6rem; border-top: 1px solid rgba(255,255,255,.24); }
@@ -182,15 +182,27 @@ main { overflow: hidden; }
 .toolkit-tags { display: flex; flex-wrap: wrap; gap: .7rem; }
 .toolkit-tags span { border-radius: 999px; background: #f1edf7; color: #554770; padding: .55rem 1.05rem; font-size: 1.25rem; font-weight: 700; }
 
-.contact { background: #382b55; text-align: center; color: #fff; }
-.contact-panel { display: flex; flex-direction: column; align-items: center; }
+.contact { background: #382b55; color: #fff; }
+.contact-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: clamp(4rem, 8vw, 12rem); align-items: center; }
 .contact-panel .section-kicker { color: #f3b6ca; }
-.contact-panel h2 { max-width: 68rem; }
-.contact-panel > p:not(.section-kicker) { max-width: 63rem; color: #eee4f3; font-size: 1.8rem; line-height: 1.6; }
-.contact-panel .btn { margin-top: 3rem; }
-.contact-panel__email { color: #e4d8ec; font-size: 1.4rem; margin-top: 1.3rem; }
-.main-footer { background: #251d3a; }
-.main-footer__upper { padding: 4rem 0; }
+.contact-panel h2 { max-width: 62rem; margin-top: 1.4rem; }
+.contact-panel__intro > p:last-child { max-width: 56rem; color: #eee4f3; font-size: 1.8rem; line-height: 1.65; }
+.contact-panel__card { min-width: 0; padding: clamp(2.5rem, 4vw, 4rem); border: 1px solid rgba(255,255,255,.22); border-radius: 2rem; background: rgba(255,255,255,.07); box-shadow: 0 20px 55px rgba(21,13,40,.12); }
+.contact-panel__label { color: #e8d6ec; font-size: 1.45rem; font-weight: 700; }
+.contact-panel__email { display: inline-flex; gap: 1rem; align-items: baseline; margin-top: 1.4rem; color: #fff; font-size: clamp(1.7rem, 2.1vw, 2.3rem); font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; text-decoration: underline; text-decoration-color: #f4bdd0; text-underline-offset: .45rem; }
+.contact-panel__email:hover { color: #ffd5e2; }
+.contact-panel__email span { flex: none; color: #f4bdd0; text-decoration: none; }
+.contact-panel__socials { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin-top: 3.5rem; padding-top: 2.2rem; border-top: 1px solid rgba(255,255,255,.2); font-size: 1.45rem; }
+.contact-panel__socials > span { width: 100%; color: #d8c7df; }
+.contact-panel__socials a { color: #fff; font-weight: 700; text-decoration: underline; text-decoration-color: rgba(255,255,255,.4); text-underline-offset: .35rem; }
+.contact-panel__socials a:hover { color: #ffd5e2; }
+.contact-panel__socials a span { margin-left: .2rem; color: #f4bdd0; }
+.main-footer { background: #251d3a; color: #d8cee0; }
+.main-footer__inner { display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding: 2.6rem 0; }
+.main-footer small, .main-footer__inner a { font-size: 1.35rem; line-height: 1.5; }
+.main-footer__inner a { color: #fff; font-weight: 700; }
+.main-footer__inner a:hover { color: #f4bdd0; }
+.main-footer__inner a span { margin-left: .4rem; }
 
 @media (max-width: 1050px) {
   .header__links { display: none; }
@@ -215,6 +227,8 @@ main { overflow: hidden; }
   .project-card__body { padding: 2.6rem; }
   .about-grid { gap: 2rem; }
   .portfolio-heading { margin-bottom: 3rem; }
+  .contact-panel { grid-template-columns: 1fr; gap: 3rem; }
+  .contact-panel__card { max-width: 60rem; }
 }
 @media (max-width: 420px) {
   .header__logo-sub { font-size: 1.25rem; }
@@ -348,8 +362,6 @@ main { overflow: hidden; }
 .section-kicker { text-transform: none; letter-spacing: .02em; font-size: 1.6rem; }
 .portfolio-section { padding: 8rem 0; }
 .project-card, .hackathon-card, .toolkit-grid article { box-shadow: 0 7px 24px rgba(52, 36, 76, .045); }
-.contact-panel .btn { color: #382b55; background: #f4bdd0; border-radius: 1rem; text-transform: none; font-size: 1.6rem; letter-spacing: 0; }
-.contact-panel .btn:hover { background: #ffd5e2; }
 
 @media (max-width: 1050px) {
   .header__logo-img-cont { flex-basis: 4.5rem; width: 4.5rem; height: 4.5rem; margin-right: 1.2rem; }
@@ -394,25 +406,6 @@ main { overflow: hidden; }
   .hero-typed:not(.is-complete)::after { animation: none; }
 }
 
-/* Single email call to action: contact section only. */
-.contact-panel__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; margin-top: 3rem; }
-.contact-panel__actions .btn { margin-top: 0; }
-.btn-outline {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.4rem 2.4rem;
-  border: 1px solid rgba(255, 255, 255, .4);
-  border-radius: 1rem;
-  color: #fff;
-  font-size: 1.6rem;
-  font-weight: 700;
-  line-height: 1.2;
-  text-decoration: none;
-  transition: background .2s, border-color .2s;
-}
-.btn-outline:hover { background: rgba(255, 255, 255, .12); border-color: #fff; }
-.contact-panel__email { color: #cdbfdc; font-size: 1.5rem; margin-top: 2rem; user-select: all; }
 .about-grid__copy p:last-child { margin-bottom: 0; }
 
 /* Hero portrait: theme-coloured backing and a "say cheese" photo swap. */
