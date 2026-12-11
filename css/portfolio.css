@@ -393,3 +393,67 @@ main { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .hero-typed:not(.is-complete)::after { animation: none; }
 }
+
+/* Single email call to action: contact section only. */
+.contact-panel__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; margin-top: 3rem; }
+.contact-panel__actions .btn { margin-top: 0; }
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.4rem 2.4rem;
+  border: 1px solid rgba(255, 255, 255, .4);
+  border-radius: 1rem;
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background .2s, border-color .2s;
+}
+.btn-outline:hover { background: rgba(255, 255, 255, .12); border-color: #fff; }
+.contact-panel__email { color: #cdbfdc; font-size: 1.5rem; margin-top: 2rem; user-select: all; }
+.about-grid__copy p:last-child { margin-bottom: 0; }
+
+/* Hero portrait: theme-coloured backing and a "say cheese" photo swap. */
+.home-hero__portrait-wrap { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.home-hero__portrait-wrap::before {
+  background: linear-gradient(135deg, #e3d3f0 0%, #f4bdd0 100%);
+  transition: transform .45s cubic-bezier(.34, 1.56, .64, 1);
+}
+.home-hero__portrait-wrap.is-cheese::before { transform: rotate(4deg) translate(.4rem, .4rem); }
+.home-hero__portrait.home-hero__portrait--cheese {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+  transition: opacity .35s ease;
+}
+.home-hero__portrait-wrap.is-cheese .home-hero__portrait--cheese { opacity: 1; }
+.home-hero__flash {
+  position: absolute;
+  inset: 0;
+  border-radius: 2rem;
+  background: #fff;
+  opacity: 0;
+  pointer-events: none;
+}
+.home-hero__portrait-wrap.is-flash .home-hero__flash { animation: portrait-flash .5s ease-out; }
+@keyframes portrait-flash { 0% { opacity: .85; } 100% { opacity: 0; } }
+.home-hero__caption {
+  position: absolute;
+  left: -1.6rem;
+  bottom: 2.4rem;
+  padding: .8rem 1.5rem;
+  border-radius: 999px;
+  background: #f4bdd0;
+  color: #382b55;
+  font-size: 1.6rem;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(56, 43, 85, .18);
+  opacity: 0;
+  transform: scale(.6) rotate(-10deg);
+  transition: opacity .25s, transform .45s cubic-bezier(.34, 1.56, .64, 1);
+  pointer-events: none;
+}
+.home-hero__portrait-wrap.is-cheese .home-hero__caption { opacity: 1; transform: scale(1) rotate(-6deg); }

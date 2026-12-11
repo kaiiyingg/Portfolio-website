@@ -46,3 +46,45 @@ if (typedName) {
     }, 115);
   }
 }
+
+// Hero portrait: swaps to the "say cheese" photo by itself, on hover, and on tap.
+const portraitWrap = document.querySelector('.home-hero__portrait-wrap');
+if (portraitWrap) {
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let isHovering = false;
+
+  const setCheese = (on) => {
+    if (portraitWrap.classList.contains('is-cheese') === on) return;
+    portraitWrap.classList.toggle('is-cheese', on);
+    if (!reduceMotion) {
+      portraitWrap.classList.remove('is-flash');
+      void portraitWrap.offsetWidth;
+      portraitWrap.classList.add('is-flash');
+    }
+  };
+
+  portraitWrap.addEventListener('pointerenter', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    isHovering = true;
+    setCheese(true);
+  });
+  portraitWrap.addEventListener('pointerleave', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    isHovering = false;
+    setCheese(false);
+  });
+  portraitWrap.addEventListener('click', () => {
+    if (!isHovering) setCheese(!portraitWrap.classList.contains('is-cheese'));
+  });
+
+  if (!reduceMotion) {
+    const loop = () => {
+      const showingCheese = portraitWrap.classList.contains('is-cheese');
+      window.setTimeout(() => {
+        if (!isHovering) setCheese(!showingCheese);
+        loop();
+      }, showingCheese ? 2500 : 4000);
+    };
+    loop();
+  }
+}

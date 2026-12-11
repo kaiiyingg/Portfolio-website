@@ -10,7 +10,7 @@
 
     <link rel="icon" href="imgs/jpeg/ky_initial.jpg" type="image/jpeg" />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/portfolio.css?v=20261207-compact-pilly" />
+    <link rel="stylesheet" href="css/portfolio.css?v=20261208-cheese" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,6 +37,7 @@
             <li class="header__link-wrapper">
               <a href="./index.html#home" class="header__link">Home</a>
             </li>
+            <li class="header__link-wrapper"><a href="./index.html#about" class="header__link">About</a></li>
             <li class="header__link-wrapper">
               <a href="./index.html#projects" class="header__link">Projects</a>
             </li>
@@ -44,7 +45,7 @@
               <a href="./index.html#experience" class="header__link">Experience</a>
             </li>
             <li class="header__link-wrapper"><a href="./index.html#hackathons" class="header__link">Hackathons</a></li>
-            <li class="header__link-wrapper"><a href="./index.html#about" class="header__link">About</a></li>
+            <li class="header__link-wrapper"><a href="./index.html#skills" class="header__link">Skills</a></li>
             <li class="header__link-wrapper">
               <a href="./index.html#contact" class="header__link">Contact</a>
             </li>
@@ -67,10 +68,10 @@
         <div class="header__sm-menu-content">
           <ul class="header__sm-menu-links">
             <li class="header__sm-menu-link"><a href="./index.html#home">Home</a></li>
+            <li class="header__sm-menu-link"><a href="./index.html#about">About</a></li>
             <li class="header__sm-menu-link"><a href="./index.html#projects">Projects</a></li>
             <li class="header__sm-menu-link"><a href="./index.html#experience">Experience</a></li>
             <li class="header__sm-menu-link"><a href="./index.html#hackathons">Hackathons</a></li>
-            <li class="header__sm-menu-link"><a href="./index.html#about">About</a></li>
             <li class="header__sm-menu-link"><a href="./index.html#skills">Skills</a></li>
             <li class="header__sm-menu-link"><a href="./index.html#contact">Contact</a></li>
           </ul>
@@ -82,18 +83,28 @@
     <section class="home-hero" id="home">
       <div class="home-hero__content">
         <div class="home-hero__copy">
-          <p class="hero-kicker">Computer Science student at NTU</p>
+          <p class="hero-kicker">Computer Science student at NTU, class of 2028</p>
           <h1 class="heading-primary" aria-label="Hello, I'm Kai Ying.">Hello, I'm <span class="hero-typed is-complete" data-text="Kai Ying." aria-hidden="true">Kai Ying.</span></h1>
           <p class="hero-lead">I learn by building things people can use.</p>
-          <p class="hero-intro">From a pharmacy app that keeps patients in the loop to AI tools that give teams time back, I love turning messy problems into working products. I build full stack applications and practical AI.</p>
+          <p class="hero-intro">Full stack apps and practical AI, from a pharmacy app that keeps patients in the loop to tools that give teams time back.</p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn--bg">Explore my work</a>
-            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=chongkaiying578%40gmail.com&amp;su=Let%27s%20connect" class="hero-email" target="_blank" rel="noreferrer noopener">Email me</a>
+            <a href="#experience" class="hero-email">See my experience</a>
           </div>
         </div>
         <div class="home-hero__portrait-wrap">
           <img src="./imgs/jpeg/professional_standing_image.jpg" alt="Kai Ying standing by a city window" class="home-hero__portrait" width="960" height="1280" />
+          <img src="./imgs/jpeg/professional_standing_cheese.png" alt="" aria-hidden="true" class="home-hero__portrait home-hero__portrait--cheese" width="960" height="1280" />
+          <span class="home-hero__flash" aria-hidden="true"></span>
+          <span class="home-hero__caption" aria-hidden="true">Say cheese!</span>
         </div>
+      </div>
+    </section>
+
+    <section id="about" class="about sec-pad portfolio-section">
+      <div class="main-container about-grid">
+        <div><p class="section-kicker">A little about me</p><h2>Curious about the problem. I love building the solution.</h2></div>
+        <div class="about-grid__copy"><p>I enjoy taking ownership across the stack and working closely with teammates and stakeholders from the first rough idea to the finished product.</p><p>I'm drawn to software engineering and applied AI, especially when they can make healthcare, education, or everyday work more accessible. Away from the screen, I enjoy films and exercise.</p></div>
       </div>
     </section>
 
@@ -103,7 +114,7 @@
         <div class="project-grid">
           <article class="project-card project-card--featured" id="pilly">
             <div class="project-card__visual project-card__visual--pilly"><img src="./imgs/png/pilly_logo.png" alt="Pilly logo" loading="lazy" /></div>
-            <div class="project-card__body"><p class="project-card__eyebrow">Patient-facing pharmacy platform</p><h3>Pilly</h3><p class="project-card__pitch">Making hospital pharmacy visits clearer and safer.</p><p class="project-card__copy">Our team built a multilingual pharmacy platform that supports medication checks and pill counting while giving patients live queue updates, reminders, and an AI assistant across text, voice, image, and video.</p><p class="project-card__outcome"><strong>Outcome</strong> 1st of 35 teams at NTU SummerBuild and Best Use of Reka AI.</p><div class="project-card__tags"><span>React</span><span>FastAPI</span><span>Supabase</span><span>Reka AI</span><span>GPT 4.1</span><span>PWA</span></div><div class="card-links"><a href="https://devpost.com/software/pilly-689q31" target="_blank" rel="noreferrer noopener">Devpost</a><a href="https://www.youtube.com/watch?v=iFPMjVzcIf0" target="_blank" rel="noreferrer noopener">Demo</a><a href="https://github.com/kaiiyingg/SummerBuild" target="_blank" rel="noreferrer noopener">GitHub</a><a href="https://reka.ai/news/what-some-students-built-with-reka-ai-in-four-weeks" target="_blank" rel="noreferrer noopener">Reka AI blog</a><a href="https://pilly-hn6n.onrender.com/" target="_blank" rel="noreferrer noopener">App</a></div></div>
+            <div class="project-card__body"><p class="project-card__eyebrow">Patient-facing pharmacy platform</p><h3>Pilly</h3><p class="project-card__pitch">Safer pharmacy visits, in the patient's own language.</p><p class="project-card__copy">A multilingual platform for hospital pharmacies. Pharmacists get medication checks and pill counting. Patients get live queue updates, reminders, and an AI assistant that understands text, voice, image, and video.</p><p class="project-card__outcome"><strong>Outcome</strong> 1st of 35 teams at NTU SummerBuild.</p><div class="project-card__tags"><span>React</span><span>FastAPI</span><span>Supabase</span><span>Reka AI</span><span>GPT 4.1</span><span>PWA</span></div><div class="card-links"><a href="https://devpost.com/software/pilly-689q31" target="_blank" rel="noreferrer noopener">Devpost</a><a href="https://www.youtube.com/watch?v=iFPMjVzcIf0" target="_blank" rel="noreferrer noopener">Demo</a><a href="https://github.com/kaiiyingg/SummerBuild" target="_blank" rel="noreferrer noopener">GitHub</a><a href="https://reka.ai/news/what-some-students-built-with-reka-ai-in-four-weeks" target="_blank" rel="noreferrer noopener">Reka AI blog</a><a href="https://pilly-hn6n.onrender.com/" target="_blank" rel="noreferrer noopener">App</a></div></div>
           </article>
           <article class="project-card">
             <div class="project-card__visual"><img src="./imgs/png/TechPulse discover page.png" alt="TechPulse article discovery page" loading="lazy" /></div>
@@ -126,7 +137,7 @@
             <details>
               <summary>
                 <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2026-07">Jul 2026</time> – <time datetime="2026-12">Dec 2026</time></span><span class="timeline-item__duration">6 months</span></span>
-                <span class="timeline-item__main"><span class="timeline-item__company">Panasonic R&amp;D Center</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">I built and deployed a reusable AI platform, upgraded a knowledge assistant, and improved analytics and invoice tools with stakeholders.</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">Panasonic R&amp;D Center</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">I took AI products from requirements to self-hosted deployment, traced production bottlenecks through logs and resource monitoring before redeploying on AWS EC2, and shaped solutions with stakeholders and accountants through weekly progress updates.</span></span>
                 <span class="timeline-item__toggle" aria-hidden="true"></span>
               </summary>
               <div class="timeline-item__details">
@@ -144,7 +155,7 @@
             <details>
               <summary>
                 <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2026-05">May 2026</time> – <time datetime="2026-07">Jul 2026</time></span><span class="timeline-item__duration">3 months</span></span>
-                <span class="timeline-item__main"><span class="timeline-item__company">Hutchinson Research &amp; Innovation</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">I cut feature delivery time by 70%, built 90% accurate Excel automation, improved a multilingual chatbot, and stress-tested services for scale.</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">Hutchinson Research &amp; Innovation</span><span class="timeline-item__role">Full stack developer intern</span><span class="timeline-item__preview">I cut feature delivery time by 70% with a secure framework I trained developers to adopt, delivered 90% accurate Excel automation, and used benchmarks and k6 load tests to improve chatbot quality and find scaling limits before deployment.</span></span>
                 <span class="timeline-item__toggle" aria-hidden="true"></span>
               </summary>
               <div class="timeline-item__details">
@@ -162,7 +173,7 @@
             <details>
               <summary>
                 <span class="timeline-item__date"><span class="timeline-item__range"><time datetime="2025-05">May 2025</time> – <time datetime="2025-08">Aug 2025</time></span><span class="timeline-item__duration">4 months</span></span>
-                <span class="timeline-item__main"><span class="timeline-item__company">TetriXX</span><span class="timeline-item__role">Software developer intern</span><span class="timeline-item__preview">I built logistics APIs, automated freight pricing and historical cost analysis, and strengthened testing and quality checks, improving cost accuracy by 15%.</span></span>
+                <span class="timeline-item__main"><span class="timeline-item__company">TetriXX</span><span class="timeline-item__role">Software developer intern</span><span class="timeline-item__preview">I built Spring Boot logistics APIs end to end, automated freight pricing to improve cost accuracy by 15%, and raised backend reliability through automated tests, validation, and CI/CD checks in an Agile team.</span></span>
                 <span class="timeline-item__toggle" aria-hidden="true"></span>
               </summary>
               <div class="timeline-item__details">
@@ -183,20 +194,13 @@
       <div class="main-container">
         <div class="portfolio-heading"><p class="section-kicker">Teamwork under pressure</p><h2>Hackathons &amp; impact</h2><p>Fast builds, thoughtful collaboration, and solutions shaped around the people using them.</p></div>
         <div class="hackathon-grid">
-          <article class="hackathon-card"><span class="hackathon-card__date">Oct 2026</span><h3>JPMorganChase Code for Good</h3><p class="hackathon-card__focus">Making early learning gaps easier to spot.</p><p>I led a team of four building a gamified assessment platform for young students, with instant feedback and AI insights that help tutors tailor support.</p><div class="hackathon-card__tags"><span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span></div><div class="card-links"><a href="https://github.com/oreonat-code/Cat-on-a-Mission" target="_blank" rel="noreferrer noopener">GitHub</a><a href="https://docs.google.com/presentation/d/1lgmaqT44ZVx2WKieAjXuFZjZw7M_VKrbDF-XJ6sOhAQ/edit?usp=sharing" target="_blank" rel="noreferrer noopener">Slides</a></div></article>
-          <article class="hackathon-card"><span class="hackathon-card__date">Jul–Aug 2026</span><h3>Morgan Stanley Code to Give</h3><p class="hackathon-card__focus">Giving a nonprofit one place to coordinate its work.</p><p>With a team of six, I built responsive full stack features for volunteer, beneficiary, event, and course management, alongside matching and impact analytics.</p><div class="hackathon-card__tags"><span>TypeScript</span><span>React</span><span>Tailwind CSS</span><span>FastAPI</span></div><div class="card-links"><a href="https://github.com/sri7373/Morgan-Stanley-Hackathon-Code-to-Give-Team-10" target="_blank" rel="noreferrer noopener">GitHub</a></div></article>
-          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">June 2026</span><div class="award-badges"><span class="winner-badge">Champion <span>1st of 35 teams</span></span><span class="winner-badge">Best Use of Reka AI</span></div><h3>NTU SummerBuild</h3><p class="hackathon-card__focus">Helping pharmacies catch errors while keeping patients informed.</p><p>Our team built Pilly for medication checks, pill counting, live queue updates, and AI support in four languages.</p><div class="hackathon-card__tags"><span>React</span><span>FastAPI</span><span>Supabase</span><span>Reka AI</span><span>GPT 4.1</span><span>PWA</span></div><div class="card-links"><a href="#pilly">Explore Pilly</a></div></article>
-          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">September 2025</span><div class="award-badges"><span class="winner-badge">Champion <span>1st of 20 teams</span></span></div><h3>GIC #CODETOIMPACT</h3><p class="hackathon-card__focus">Turning lengthy investment documents into actionable risk insights.</p><p>I led a team of five building fast risk analytics APIs and an AI reporting and compliance chatbot that could identify guideline breaches in 100+ page documents.</p><div class="hackathon-card__tags"><span>LangChain</span><span>RAG</span><span>GPT-4o-mini</span><span>AWS EC2</span></div><div class="card-links"><a href="https://www.linkedin.com/posts/kai-ying-chong-907bb6178_codetoimpact-gic-gichackathon-activity-7370650020624334848-KX4d" target="_blank" rel="noreferrer noopener">LinkedIn post</a></div></article>
-          <article class="hackathon-card"><span class="hackathon-card__date">Jun–Jul 2025</span><h3>GovTech x NTUPC Product Hackathon</h3><p class="hackathon-card__focus">Making sustainability certificates easier to verify.</p><p>With three teammates, I explored market opportunities for GovTech’s no-code BoB platform and proposed a blockchain-based certificate verification concept. I designed OCR data extraction and automatic eligibility matching for the proposed workflow.</p><div class="hackathon-card__tags"><span>Market validation</span><span>OCR</span><span>Blockchain</span></div><div class="card-links"><a href="https://canva.link/57j996oee8jddyz" target="_blank" rel="noreferrer noopener">Slides</a></div></article>
-          <article class="hackathon-card"><span class="hackathon-card__date">Jan–Feb 2025</span><h3>Hack4Good NUS Web Development Hackathon</h3><p class="hackathon-card__focus">Bringing mini-mart shopping and vouchers into one web app.</p><p>In a team of four, I helped structure and develop a web-based mini-mart and voucher system.</p><div class="hackathon-card__tags"><span>React</span><span>Python</span></div></article>
+          <article class="hackathon-card"><span class="hackathon-card__date">Oct 2026</span><h3>JPMorganChase Code for Good</h3><p class="hackathon-card__focus">Turning play into an early warning for learning gaps.</p><p>I led a team of four building a gamified assessment platform for young students, with instant feedback and AI insights that help tutors tailor support.</p><div class="hackathon-card__tags"><span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span></div><div class="card-links"><a href="https://github.com/oreonat-code/Cat-on-a-Mission" target="_blank" rel="noreferrer noopener">GitHub</a><a href="https://docs.google.com/presentation/d/1lgmaqT44ZVx2WKieAjXuFZjZw7M_VKrbDF-XJ6sOhAQ/edit?usp=sharing" target="_blank" rel="noreferrer noopener">Slides</a></div></article>
+          <article class="hackathon-card"><span class="hackathon-card__date">Jul–Aug 2026</span><h3>Morgan Stanley Code to Give</h3><p class="hackathon-card__focus">One hub for a nonprofit's people, events, and impact.</p><p>With a team of six, I built responsive full stack features for volunteer, beneficiary, event, and course management, alongside matching and impact analytics.</p><div class="hackathon-card__tags"><span>TypeScript</span><span>React</span><span>Tailwind CSS</span><span>FastAPI</span></div><div class="card-links"><a href="https://github.com/sri7373/Morgan-Stanley-Hackathon-Code-to-Give-Team-10" target="_blank" rel="noreferrer noopener">GitHub</a></div></article>
+          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">June 2026</span><div class="award-badges"><span class="winner-badge">Champion <span>1st of 35 teams</span></span><span class="winner-badge">Best Use of Reka AI</span></div><h3>NTU SummerBuild</h3><p class="hackathon-card__focus">Safer pharmacy visits, built in four weeks.</p><p>We had four weeks to take Pilly from idea to a working, deployed app, with 34 other teams in the race.</p><div class="card-links"><a href="#pilly">Explore Pilly</a></div></article>
+          <article class="hackathon-card hackathon-card--winner"><span class="hackathon-card__date">September 2025</span><div class="award-badges"><span class="winner-badge">Champion <span>1st of 20 teams</span></span></div><h3>GIC #CODETOIMPACT</h3><p class="hackathon-card__focus">From 100+ page investment documents to clear risk answers.</p><p>I led a team of five building fast risk analytics APIs and an AI reporting and compliance chatbot that could identify guideline breaches in 100+ page documents.</p><div class="hackathon-card__tags"><span>LangChain</span><span>RAG</span><span>GPT-4o-mini</span><span>AWS EC2</span></div><div class="card-links"><a href="https://www.linkedin.com/posts/kai-ying-chong-907bb6178_codetoimpact-gic-gichackathon-activity-7370650020624334848-KX4d" target="_blank" rel="noreferrer noopener">LinkedIn post</a></div></article>
+          <article class="hackathon-card"><span class="hackathon-card__date">Jun–Jul 2025</span><h3>GovTech x NTUPC Product Hackathon</h3><p class="hackathon-card__focus">Making sustainability certificates quick to verify and hard to fake.</p><p>With three teammates, I explored market opportunities for GovTech’s no-code BoB platform and proposed a blockchain-based certificate verification concept. I designed OCR data extraction and automatic eligibility matching for the proposed workflow.</p><div class="hackathon-card__tags"><span>Market validation</span><span>OCR</span><span>Blockchain</span></div><div class="card-links"><a href="https://canva.link/57j996oee8jddyz" target="_blank" rel="noreferrer noopener">Slides</a></div></article>
+          <article class="hackathon-card"><span class="hackathon-card__date">Jan–Feb 2025</span><h3>Hack4Good NUS Web Development Hackathon</h3><p class="hackathon-card__focus">One web app for mini-mart shopping and vouchers.</p><p>In a team of four, I helped structure and develop a web-based mini-mart and voucher system.</p><div class="hackathon-card__tags"><span>React</span><span>Python</span></div></article>
         </div>
-      </div>
-    </section>
-
-    <section id="about" class="about sec-pad portfolio-section">
-      <div class="main-container about-grid">
-        <div><p class="section-kicker">A little about me</p><h2>Curious about the problem. I love building the solution.</h2></div>
-        <div class="about-grid__copy"><p>I'm a Computer Science undergraduate at Nanyang Technological University, graduating in 2028. I enjoy taking ownership across the stack and working closely with teammates and stakeholders to turn a rough idea into a usable product.</p><p>I'm drawn to software engineering and applied AI, especially when they can make healthcare, education, or everyday work more accessible. Away from the screen, I enjoy films and exercise.</p><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=chongkaiying578%40gmail.com&amp;su=Let%27s%20connect" target="_blank" rel="noreferrer noopener">Let's connect</a></div>
       </div>
     </section>
 
@@ -217,7 +221,7 @@
     </section>
 
     <section id="contact" class="contact sec-pad portfolio-section">
-      <div class="main-container contact-panel"><p class="section-kicker">Get in touch</p><h2>Have something worth building together?</h2><p>I'm open to software engineering opportunities and collaborations. I'd love to hear what you're working on.</p><a class="btn btn--bg" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=chongkaiying578%40gmail.com&amp;su=Let%27s%20connect" target="_blank" rel="noreferrer noopener">Email Kai Ying</a><span class="contact-panel__email">chongkaiying578@gmail.com</span></div>
+      <div class="main-container contact-panel"><p class="section-kicker">Get in touch</p><h2>Have something worth building together?</h2><p>I'm open to software engineering opportunities and collaborations. I'd love to hear what you're working on.</p><div class="contact-panel__actions"><a class="btn btn--bg" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=chongkaiying578%40gmail.com&amp;su=Let%27s%20connect" target="_blank" rel="noreferrer noopener">Send an email</a><a class="btn-outline" href="https://www.linkedin.com/in/kai-ying-chong" target="_blank" rel="noreferrer noopener">LinkedIn</a><a class="btn-outline" href="https://github.com/kaiiyingg" target="_blank" rel="noreferrer noopener">GitHub</a></div><span class="contact-panel__email">chongkaiying578@gmail.com</span></div>
     </section>
   </main>
 
@@ -229,13 +233,6 @@
               <span>Socials</span>
             </h2>
             <div class="main-footer__social-cont">
-              <a target="_blank" rel="noreferrer noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=chongkaiying578%40gmail.com&amp;su=Let%27s%20connect">
-                <img
-                  class="main-footer__icon"
-                  src="./imgs/svg/gmail_logo.svg"
-                  alt="Gmail"
-                />
-              </a>
               <a target="_blank" rel="noreferrer noopener" href="https://www.linkedin.com/in/kai-ying-chong">
                 <img
                   class="main-footer__icon"
@@ -254,9 +251,6 @@
           </div>
           <div class="main-footer__row main-footer__row-2">
             <h4 class="heading heading-sm text-lt">Chong Kai Ying</h4>
-            <p class="main-footer__short-desc">
-            I build full stack products and practical AI tools with a focus on the people who use them.
-            </p>
           </div>
         </div>
         <div class="main-footer__lower">
@@ -267,7 +261,7 @@
       </div>
     </footer>
 
-    <script src="./index.js"></script>
+    <script src="./index.js?v=20261208-cheese"></script>
   </body>
 </html>
 
