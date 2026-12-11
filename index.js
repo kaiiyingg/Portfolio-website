@@ -27,6 +27,43 @@ window.addEventListener('resize', () => {
   if (window.innerWidth > 1050) setMenuOpen(false);
 });
 
+const typedName = document.querySelector('.hero-typed');
+if (typedName) {
+  const fullName = typedName.dataset.text;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let typingTimer;
+  let wasInView = false;
+
+  const typeName = () => {
+    window.clearInterval(typingTimer);
+    typedName.textContent = '';
+    typedName.classList.remove('is-complete');
+    let character = 0;
+    typingTimer = window.setInterval(() => {
+      character += 1;
+      typedName.textContent = fullName.slice(0, character);
+      if (character === fullName.length) {
+        window.clearInterval(typingTimer);
+        typedName.classList.add('is-complete');
+      }
+    }, 115);
+  };
+
+  if (reduceMotion) {
+    typedName.classList.add('is-complete');
+  } else if ('IntersectionObserver' in window) {
+    typedName.textContent = '';
+    const observer = new IntersectionObserver(([entry]) => {
+      const isInView = entry.intersectionRatio >= 0.25;
+      if (isInView && !wasInView) typeName();
+      wasInView = isInView;
+    }, { threshold: [0, 0.25] });
+    observer.observe(document.querySelector('.home-hero'));
+  } else {
+    typeName();
+  }
+}
+
 // Alternate the portrait every three seconds while it is in view.
 const portraitWrap = document.querySelector('.home-hero__portrait-wrap');
 if (portraitWrap) {

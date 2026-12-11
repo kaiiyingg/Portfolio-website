@@ -296,6 +296,18 @@ main { overflow: hidden; }
   text-transform: none;
 }
 .home-hero .heading-primary span { color: var(--accent); }
+.home-hero .heading-primary .hero-typed { display: inline-block; min-width: 8.6ch; color: var(--accent); white-space: nowrap; }
+.hero-typed:not(.is-complete)::after {
+  content: "";
+  display: inline-block;
+  width: .07em;
+  height: .8em;
+  margin-left: .08em;
+  vertical-align: -.04em;
+  background: var(--rose);
+  animation: hero-cursor .7s step-end infinite;
+}
+@keyframes hero-cursor { 50% { opacity: 0; } }
 .hero-lead {
   max-width: 62rem;
   margin-top: 2rem;
@@ -354,6 +366,8 @@ main { overflow: hidden; }
 
 .section-kicker { text-transform: none; letter-spacing: .02em; font-size: 1.6rem; }
 .portfolio-section { padding: 8rem 0; }
+.hackathons-section.portfolio-section { padding-bottom: 4rem; }
+.skills-section.portfolio-section { padding-top: 4rem; }
 .project-card, .hackathon-card, .toolkit-grid article { box-shadow: 0 7px 24px rgba(52, 36, 76, .045); }
 .achievement-strip { border-top: 1px solid #e7dced; border-bottom: 1px solid #e7dced; background: linear-gradient(90deg, #f2ebf7, #fbf7fb); }
 .achievement-strip__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: min(120rem, calc(100% - 5rem)); margin: 0 auto; padding: 2.8rem 0; list-style: none; }
@@ -382,6 +396,8 @@ main { overflow: hidden; }
 }
 @media (max-width: 760px) {
   .portfolio-section { padding: 6rem 0; }
+  .hackathons-section.portfolio-section { padding-bottom: 3rem; }
+  .skills-section.portfolio-section { padding-top: 3rem; }
   .achievement-strip__list strong { font-size: 3.2rem; }
   .about.portfolio-section { padding: 5.5rem 0; }
   .experience-timeline { padding-left: 2.8rem; }
@@ -412,6 +428,7 @@ main { overflow: hidden; }
   .header__logo-img-cont { flex-basis: 4rem; width: 4rem; height: 4rem; margin-right: .9rem; }
   .header__logo-sub { font-size: 1.6rem; letter-spacing: .03em; }
   .home-hero .heading-primary { font-size: 4.1rem; }
+  .home-hero .heading-primary .hero-typed { min-width: 0; }
   .hero-actions { gap: 1rem; }
   .hero-actions .btn, .hero-email { padding: 1.2rem 1.7rem; font-size: 1.5rem; }
 }
@@ -445,23 +462,23 @@ main { overflow: hidden; }
 @keyframes portrait-flash { 0% { opacity: .35; } 100% { opacity: 0; } }
 .home-hero__caption {
   position: absolute;
-  right: -1rem;
+  left: -1.6rem;
   bottom: 2.4rem;
-  z-index: 1;
-  padding: .8rem 1.4rem;
+  padding: .8rem 1.5rem;
   border-radius: 999px;
-  background: #fff;
+  background: #f4bdd0;
   color: #382b55;
   font-size: 1.6rem;
   font-weight: 800;
   box-shadow: 0 8px 20px rgba(56, 43, 85, .18);
   opacity: 0;
-  transform: translateY(.6rem) rotate(-6deg);
-  transition: opacity .25s, transform .25s;
+  transform: scale(.6) rotate(-10deg);
+  transition: opacity .25s, transform .45s cubic-bezier(.34, 1.56, .64, 1);
   pointer-events: none;
 }
-.home-hero__portrait-wrap.is-cheese .home-hero__caption { opacity: 1; transform: translateY(0) rotate(-6deg); }
+.home-hero__portrait-wrap.is-cheese .home-hero__caption { opacity: 1; transform: scale(1) rotate(-6deg); }
 @media (prefers-reduced-motion: reduce) {
+  .hero-typed:not(.is-complete)::after { animation: none; }
   .home-hero__portrait-wrap::before,
   .home-hero__portrait--cheese,
   .home-hero__caption { transition: none; }
