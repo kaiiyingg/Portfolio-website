@@ -443,7 +443,26 @@ main { overflow: hidden; }
 }
 .home-hero__portrait-wrap.is-flash .home-hero__flash { animation: portrait-flash .35s ease-out; }
 @keyframes portrait-flash { 0% { opacity: .35; } 100% { opacity: 0; } }
+.home-hero__caption {
+  position: absolute;
+  right: -1rem;
+  bottom: 2.4rem;
+  z-index: 1;
+  padding: .8rem 1.4rem;
+  border-radius: 999px;
+  background: #fff;
+  color: #382b55;
+  font-size: 1.6rem;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(56, 43, 85, .18);
+  opacity: 0;
+  transform: translateY(.6rem) rotate(-6deg);
+  transition: opacity .25s, transform .25s;
+  pointer-events: none;
+}
+.home-hero__portrait-wrap.is-cheese .home-hero__caption { opacity: 1; transform: translateY(0) rotate(-6deg); }
 @media (prefers-reduced-motion: reduce) {
   .home-hero__portrait-wrap::before,
-  .home-hero__portrait--cheese { transition: none; }
+  .home-hero__portrait--cheese,
+  .home-hero__caption { transition: none; }
 }

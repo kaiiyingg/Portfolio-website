@@ -27,20 +27,32 @@ window.addEventListener('resize', () => {
   if (window.innerWidth > 1050) setMenuOpen(false);
 });
 
-// Preview the alternate portrait after five seconds in view; allow hover and manual toggling.
+// Alternate the portrait every three seconds while it is in view.
 const portraitWrap = document.querySelector('.home-hero__portrait-wrap');
 if (portraitWrap) {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let isHovering = false;
-  let isPinned = false;
-  let isAutoPreviewing = false;
-  let hasClicked = false;
-  let revealTimer;
-  let resetTimer;
+  let isAlternate = false;
+  let isInView = false;
+  let cycleTimer;
 
   const updatePortrait = () => {
-    portraitWrap.classList.toggle('is-cheese', isHovering || isPinned || isAutoPreviewing);
-    portraitWrap.setAttribute('aria-pressed', String(isPinned));
+    const showsAlternate = isHovering !== isAlternate;
+    portraitWrap.classList.toggle('is-cheese', showsAlternate);
+    portraitWrap.setAttribute('aria-pressed', String(showsAlternate));
+  };
+
+  const stopCycle = () => {
+    window.clearInterval(cycleTimer);
+    cycleTimer = undefined;
+  };
+
+  const startCycle = () => {
+    if (reduceMotion || !isInView || document.hidden || cycleTimer) return;
+    cycleTimer = window.setInterval(() => {
+      isAlternate = !isAlternate;
+      updatePortrait();
+    }, 3000);
   };
 
   portraitWrap.addEventListener('pointerenter', (event) => {
@@ -56,42 +68,34 @@ if (portraitWrap) {
   });
 
   portraitWrap.addEventListener('click', () => {
-    hasClicked = true;
-    window.clearTimeout(revealTimer);
-    window.clearTimeout(resetTimer);
-    isAutoPreviewing = false;
-    isPinned = !isPinned;
+    isAlternate = !isAlternate;
     updatePortrait();
+    stopCycle();
+    startCycle();
 
-    if (isPinned && !isHovering && !reduceMotion) {
+    if (isAlternate && !isHovering && !reduceMotion) {
       portraitWrap.classList.remove('is-flash');
       void portraitWrap.offsetWidth;
       portraitWrap.classList.add('is-flash');
     }
   });
 
-  const scheduleReveal = () => {
-    if (hasClicked || reduceMotion) return;
-    revealTimer = window.setTimeout(() => {
-      isAutoPreviewing = true;
-      updatePortrait();
-      resetTimer = window.setTimeout(() => {
-        isAutoPreviewing = false;
-        updatePortrait();
-      }, 2200);
-    }, 5000);
-  };
-
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
-      if (!entries[0].isIntersecting || entries[0].intersectionRatio < 0.5) return;
-      observer.disconnect();
-      scheduleReveal();
-    }, { threshold: 0.5 });
+      isInView = entries[0].intersectionRatio >= 0.5;
+      if (isInView) startCycle();
+      else stopCycle();
+    }, { threshold: [0, 0.5] });
     observer.observe(portraitWrap);
   } else {
-    scheduleReveal();
+    isInView = true;
+    startCycle();
   }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stopCycle();
+    else startCycle();
+  });
 }
 
 // Show full internship details on mouse hover; let clicks pin them open.
