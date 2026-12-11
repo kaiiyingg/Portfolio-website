@@ -27,15 +27,19 @@ window.addEventListener('resize', () => {
   if (window.innerWidth > 1050) setMenuOpen(false);
 });
 
-// Hero portrait: preview on mouse hover, or keep it visible after activation.
+// Preview the alternate portrait after five seconds in view; allow hover and manual toggling.
 const portraitWrap = document.querySelector('.home-hero__portrait-wrap');
 if (portraitWrap) {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let isHovering = false;
   let isPinned = false;
+  let isAutoPreviewing = false;
+  let hasClicked = false;
+  let revealTimer;
+  let resetTimer;
 
   const updatePortrait = () => {
-    portraitWrap.classList.toggle('is-cheese', isHovering || isPinned);
+    portraitWrap.classList.toggle('is-cheese', isHovering || isPinned || isAutoPreviewing);
     portraitWrap.setAttribute('aria-pressed', String(isPinned));
   };
 
@@ -52,6 +56,10 @@ if (portraitWrap) {
   });
 
   portraitWrap.addEventListener('click', () => {
+    hasClicked = true;
+    window.clearTimeout(revealTimer);
+    window.clearTimeout(resetTimer);
+    isAutoPreviewing = false;
     isPinned = !isPinned;
     updatePortrait();
 
@@ -61,4 +69,52 @@ if (portraitWrap) {
       portraitWrap.classList.add('is-flash');
     }
   });
+
+  const scheduleReveal = () => {
+    if (hasClicked || reduceMotion) return;
+    revealTimer = window.setTimeout(() => {
+      isAutoPreviewing = true;
+      updatePortrait();
+      resetTimer = window.setTimeout(() => {
+        isAutoPreviewing = false;
+        updatePortrait();
+      }, 2200);
+    }, 5000);
+  };
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      if (!entries[0].isIntersecting || entries[0].intersectionRatio < 0.5) return;
+      observer.disconnect();
+      scheduleReveal();
+    }, { threshold: 0.5 });
+    observer.observe(portraitWrap);
+  } else {
+    scheduleReveal();
+  }
 }
+
+// Show full internship details on mouse hover; let clicks pin them open.
+document.querySelectorAll('.timeline-item details').forEach((details) => {
+  const summary = details.querySelector('summary');
+  let isHovering = false;
+  let isPinned = false;
+
+  details.addEventListener('pointerenter', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    isHovering = true;
+    details.open = true;
+  });
+
+  details.addEventListener('pointerleave', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    isHovering = false;
+    if (!isPinned) details.open = false;
+  });
+
+  summary.addEventListener('click', (event) => {
+    event.preventDefault();
+    isPinned = !isPinned;
+    details.open = isPinned || isHovering;
+  });
+});
